@@ -55,7 +55,7 @@ while IFS= read -r -d '' video_file; do
         continue
     fi
 
-    ffmpeg -y \
+    ffmpeg -nostdin -y \
         -i "$video_file" \
         -vn \
         -ar 16000 \
